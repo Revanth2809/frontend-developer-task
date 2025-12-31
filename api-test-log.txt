@@ -1,0 +1,6 @@
+POST /api/auth/register → 201 Created
+POST /api/auth/login → 200 OK (JWT token generated)
+GET /api/tasks → 200 OK
+POST /api/tasks → 201 Created
+PUT /api/tasks/:id → 200 OK
+DELETE /api/tasks/:id → 200 OK

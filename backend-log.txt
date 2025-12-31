@@ -1,0 +1,5 @@
+Server running on port 5000
+MongoDB connected
+User registration API tested successfully
+User login API tested successfully
+Tasks CRUD APIs tested successfully
